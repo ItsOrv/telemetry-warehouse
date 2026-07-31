@@ -2,3 +2,4 @@
 -- how it will be read. This is the starting point the benchmark measures
 -- against, and it is close to what the production table actually looked like.
 
+DROP TABLE IF EXISTS health_naive;
