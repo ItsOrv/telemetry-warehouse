@@ -1,1 +1,3 @@
 -- The schema you get by writing down what you store, with no thought about
+-- how it will be read. This is the starting point the benchmark measures
+-- against, and it is close to what the production table actually looked like.
