@@ -4,3 +4,5 @@
 
 DROP TABLE IF EXISTS health_naive;
 
+CREATE TABLE health_naive (
+    id           BIGINT UNSIGNED NOT NULL AUTO_INCREMENT,
