@@ -7,3 +7,4 @@ DROP TABLE IF EXISTS health_naive;
 CREATE TABLE health_naive (
     id           BIGINT UNSIGNED NOT NULL AUTO_INCREMENT,
     account_id   INT UNSIGNED    NOT NULL,
+    recorded_at  DATETIME(3)     NOT NULL,
