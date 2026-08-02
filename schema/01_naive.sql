@@ -11,3 +11,4 @@ CREATE TABLE health_naive (
     score        TINYINT UNSIGNED NOT NULL,
     flood_count  INT UNSIGNED    NOT NULL DEFAULT 0,
     spam_reports INT UNSIGNED    NOT NULL DEFAULT 0,
+    trust_level  VARCHAR(16)     NOT NULL,
