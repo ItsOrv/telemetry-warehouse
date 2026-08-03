@@ -1,3 +1,4 @@
 -- Same data, arranged for the four queries this table actually serves.
 --
 -- 1. latest reading per account          (dashboard, every page load)
+-- 2. one account's history over a window (drill-down)
