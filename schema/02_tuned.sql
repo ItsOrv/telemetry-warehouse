@@ -1,0 +1,2 @@
+-- Same data, arranged for the four queries this table actually serves.
+--
