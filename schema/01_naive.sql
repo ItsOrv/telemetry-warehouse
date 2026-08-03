@@ -14,3 +14,4 @@ CREATE TABLE health_naive (
     trust_level  VARCHAR(16)     NOT NULL,
     PRIMARY KEY (id),
     KEY idx_account (account_id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
