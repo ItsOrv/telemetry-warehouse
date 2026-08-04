@@ -5,3 +5,4 @@
 -- 3. accounts whose score fell recently  (alerting, every minute)
 -- 4. daily flood totals across the pool  (reporting)
 
+DROP TABLE IF EXISTS health_tuned;
