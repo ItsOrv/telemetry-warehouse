@@ -2,3 +2,5 @@
 --
 -- 1. latest reading per account          (dashboard, every page load)
 -- 2. one account's history over a window (drill-down)
+-- 3. accounts whose score fell recently  (alerting, every minute)
+-- 4. daily flood totals across the pool  (reporting)
