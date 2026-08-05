@@ -9,3 +9,4 @@ DROP TABLE IF EXISTS health_tuned;
 
 CREATE TABLE health_tuned (
     account_id   INT UNSIGNED     NOT NULL,
+    recorded_at  DATETIME(3)      NOT NULL,
