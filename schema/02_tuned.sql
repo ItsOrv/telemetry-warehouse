@@ -11,3 +11,4 @@ CREATE TABLE health_tuned (
     account_id   INT UNSIGNED     NOT NULL,
     recorded_at  DATETIME(3)      NOT NULL,
     score        TINYINT UNSIGNED NOT NULL,
+    flood_count  INT UNSIGNED     NOT NULL DEFAULT 0,
