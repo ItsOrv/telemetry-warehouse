@@ -15,3 +15,4 @@ CREATE TABLE health_tuned (
     spam_reports INT UNSIGNED     NOT NULL DEFAULT 0,
     -- The four trust levels are a closed set. ENUM stores one byte instead of
     -- a VARCHAR per row, which at 75M rows a year is not a rounding error.
+    trust_level  ENUM('trusted','cautious','restricted','cooldown') NOT NULL,
