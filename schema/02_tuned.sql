@@ -20,3 +20,4 @@ CREATE TABLE health_tuned (
     -- InnoDB clusters on the primary key, so making it (account_id,
     -- recorded_at) stores each account's history physically together. Query 2
     -- becomes one range scan instead of a scattered secondary-index lookup
+    -- followed by a row fetch per hit.
