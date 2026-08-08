@@ -21,3 +21,4 @@ CREATE TABLE health_tuned (
     -- recorded_at) stores each account's history physically together. Query 2
     -- becomes one range scan instead of a scattered secondary-index lookup
     -- followed by a row fetch per hit.
+    PRIMARY KEY (account_id, recorded_at),
