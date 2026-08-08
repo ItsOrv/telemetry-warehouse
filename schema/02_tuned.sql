@@ -25,3 +25,4 @@ CREATE TABLE health_tuned (
 
     -- Query 4 sweeps by time across all accounts, which the clustered key
     -- cannot serve. This one covers it without touching the base rows.
+    KEY idx_time_flood (recorded_at, flood_count)
