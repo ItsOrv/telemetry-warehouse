@@ -22,3 +22,5 @@ CREATE TABLE health_tuned (
     -- becomes one range scan instead of a scattered secondary-index lookup
     -- followed by a row fetch per hit.
     PRIMARY KEY (account_id, recorded_at),
+
+    -- Query 4 sweeps by time across all accounts, which the clustered key
