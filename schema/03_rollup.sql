@@ -1,3 +1,4 @@
 -- Query 4 reads a day of samples to produce one number per day. At 12 samples
 -- an hour per account that is 288 rows per account per day to compute a total
 -- that never changes once the day is over. Keep the answer instead.
+
