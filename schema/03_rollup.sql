@@ -3,3 +3,5 @@
 -- that never changes once the day is over. Keep the answer instead.
 
 DROP TABLE IF EXISTS health_daily;
+
+CREATE TABLE health_daily (
