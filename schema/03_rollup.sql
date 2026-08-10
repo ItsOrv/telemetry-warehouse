@@ -2,3 +2,4 @@
 -- an hour per account that is 288 rows per account per day to compute a total
 -- that never changes once the day is over. Keep the answer instead.
 
+DROP TABLE IF EXISTS health_daily;
