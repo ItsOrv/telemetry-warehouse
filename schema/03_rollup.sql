@@ -5,3 +5,4 @@
 DROP TABLE IF EXISTS health_daily;
 
 CREATE TABLE health_daily (
+    day           DATE             NOT NULL,
