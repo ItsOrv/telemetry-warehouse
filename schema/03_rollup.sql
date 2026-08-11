@@ -7,3 +7,4 @@ DROP TABLE IF EXISTS health_daily;
 CREATE TABLE health_daily (
     day           DATE             NOT NULL,
     account_id    INT UNSIGNED     NOT NULL,
+    samples       INT UNSIGNED     NOT NULL,
