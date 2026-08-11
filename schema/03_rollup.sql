@@ -8,3 +8,5 @@ CREATE TABLE health_daily (
     day           DATE             NOT NULL,
     account_id    INT UNSIGNED     NOT NULL,
     samples       INT UNSIGNED     NOT NULL,
+    min_score     TINYINT UNSIGNED NOT NULL,
+    avg_score     DECIMAL(5,2)     NOT NULL,
