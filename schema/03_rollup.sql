@@ -11,3 +11,4 @@ CREATE TABLE health_daily (
     min_score     TINYINT UNSIGNED NOT NULL,
     avg_score     DECIMAL(5,2)     NOT NULL,
     flood_delta   INT UNSIGNED     NOT NULL,
+    worst_trust   ENUM('trusted','cautious','restricted','cooldown') NOT NULL,
