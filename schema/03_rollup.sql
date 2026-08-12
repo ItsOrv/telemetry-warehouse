@@ -15,3 +15,4 @@ CREATE TABLE health_daily (
     PRIMARY KEY (day, account_id),
     KEY idx_account_day (account_id, day)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
