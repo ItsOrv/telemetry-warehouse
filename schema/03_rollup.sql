@@ -12,3 +12,4 @@ CREATE TABLE health_daily (
     avg_score     DECIMAL(5,2)     NOT NULL,
     flood_delta   INT UNSIGNED     NOT NULL,
     worst_trust   ENUM('trusted','cautious','restricted','cooldown') NOT NULL,
+    PRIMARY KEY (day, account_id),
