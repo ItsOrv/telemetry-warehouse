@@ -20,3 +20,4 @@ DROP PROCEDURE IF EXISTS refresh_health_daily;
 
 DELIMITER //
 -- Rebuilds one day. Idempotent, so a failed run can simply be repeated, and
+-- backfilling is a loop over dates rather than a special code path.
