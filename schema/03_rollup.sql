@@ -16,3 +16,4 @@ CREATE TABLE health_daily (
     KEY idx_account_day (account_id, day)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 
+DROP PROCEDURE IF EXISTS refresh_health_daily;
