@@ -18,3 +18,5 @@ CREATE TABLE health_daily (
 
 DROP PROCEDURE IF EXISTS refresh_health_daily;
 
+DELIMITER //
+-- Rebuilds one day. Idempotent, so a failed run can simply be repeated, and
