@@ -17,3 +17,4 @@ CREATE TABLE health_daily (
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 
 DROP PROCEDURE IF EXISTS refresh_health_daily;
+
