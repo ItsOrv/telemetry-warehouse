@@ -23,3 +23,5 @@ DELIMITER //
 -- backfilling is a loop over dates rather than a special code path.
 CREATE PROCEDURE refresh_health_daily(IN target DATE)
 BEGIN
+    DELETE FROM health_daily WHERE day = target;
+
