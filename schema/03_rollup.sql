@@ -30,3 +30,4 @@ BEGIN
         target,
         account_id,
         COUNT(*),
+        MIN(score),
