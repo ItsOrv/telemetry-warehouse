@@ -26,3 +26,4 @@ BEGIN
     DELETE FROM health_daily WHERE day = target;
 
     INSERT INTO health_daily (day, account_id, samples, min_score, avg_score, flood_delta, worst_trust)
+    SELECT
