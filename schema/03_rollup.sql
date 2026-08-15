@@ -28,3 +28,5 @@ BEGIN
     INSERT INTO health_daily (day, account_id, samples, min_score, avg_score, flood_delta, worst_trust)
     SELECT
         target,
+        account_id,
+        COUNT(*),
