@@ -31,3 +31,4 @@ BEGIN
         account_id,
         COUNT(*),
         MIN(score),
+        ROUND(AVG(score), 2),
