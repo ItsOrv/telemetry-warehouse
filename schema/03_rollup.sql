@@ -32,3 +32,4 @@ BEGIN
         COUNT(*),
         MIN(score),
         ROUND(AVG(score), 2),
+        MAX(flood_count) - MIN(flood_count),
