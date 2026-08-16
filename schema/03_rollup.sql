@@ -33,3 +33,5 @@ BEGIN
         MIN(score),
         ROUND(AVG(score), 2),
         MAX(flood_count) - MIN(flood_count),
+        -- MAX() on an ENUM compares the strings, not the declaration order,
+        -- so it would answer 'trusted' for an account that hit 'restricted'.
