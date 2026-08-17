@@ -38,3 +38,5 @@ BEGIN
         -- trust_level+0 is the declaration index; ELT maps it back.
         ELT(MAX(trust_level + 0), 'trusted', 'cautious', 'restricted', 'cooldown')
     FROM health_tuned
+    WHERE recorded_at >= target
+      AND recorded_at < target + INTERVAL 1 DAY
