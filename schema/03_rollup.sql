@@ -37,3 +37,4 @@ BEGIN
         -- so it would answer 'trusted' for an account that hit 'restricted'.
         -- trust_level+0 is the declaration index; ELT maps it back.
         ELT(MAX(trust_level + 0), 'trusted', 'cautious', 'restricted', 'cooldown')
+    FROM health_tuned
