@@ -41,3 +41,4 @@ BEGIN
     WHERE recorded_at >= target
       AND recorded_at < target + INTERVAL 1 DAY
     GROUP BY account_id;
+END //
