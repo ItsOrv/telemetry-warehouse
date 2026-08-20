@@ -7,3 +7,4 @@ milliseconds, which depend on the machine.
 from __future__ import annotations
 
 import argparse
+import json
