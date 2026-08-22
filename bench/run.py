@@ -16,3 +16,4 @@ import sys
 import time
 from datetime import datetime, timedelta
 
+TRUST_LEVELS = ("trusted", "cautious", "restricted", "cooldown")
