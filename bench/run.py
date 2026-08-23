@@ -22,3 +22,4 @@ TRUST_WEIGHTS = (0.208, 0.787, 0.004, 0.001)
 SCORE_BY_LEVEL = {"trusted": 85, "cautious": 70, "restricted": 47, "cooldown": 39}
 
 QUERIES = {
+    "latest_per_account": """
