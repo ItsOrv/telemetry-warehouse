@@ -20,3 +20,5 @@ TRUST_LEVELS = ("trusted", "cautious", "restricted", "cooldown")
 # Proportions measured on a real pool of 155 accounts over 40 days.
 TRUST_WEIGHTS = (0.208, 0.787, 0.004, 0.001)
 SCORE_BY_LEVEL = {"trusted": 85, "cautious": 70, "restricted": 47, "cooldown": 39}
+
+QUERIES = {
