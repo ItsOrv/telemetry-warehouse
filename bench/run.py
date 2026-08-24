@@ -24,3 +24,4 @@ SCORE_BY_LEVEL = {"trusted": 85, "cautious": 70, "restricted": 47, "cooldown": 3
 QUERIES = {
     "latest_per_account": """
         SELECT account_id, MAX(recorded_at) FROM {table} GROUP BY account_id
+    """,
