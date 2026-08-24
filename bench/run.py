@@ -27,3 +27,4 @@ QUERIES = {
     """,
     "one_account_window": """
         SELECT recorded_at, score FROM {table}
+        WHERE account_id = 42
