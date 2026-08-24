@@ -25,3 +25,5 @@ QUERIES = {
     "latest_per_account": """
         SELECT account_id, MAX(recorded_at) FROM {table} GROUP BY account_id
     """,
+    "one_account_window": """
+        SELECT recorded_at, score FROM {table}
