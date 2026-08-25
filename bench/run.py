@@ -30,3 +30,4 @@ QUERIES = {
         WHERE account_id = 42
           AND recorded_at >= '{start}' AND recorded_at < '{end}'
         ORDER BY recorded_at
+    """,
