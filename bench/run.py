@@ -31,3 +31,5 @@ QUERIES = {
           AND recorded_at >= '{start}' AND recorded_at < '{end}'
         ORDER BY recorded_at
     """,
+    "recent_score_drop": """
+        SELECT account_id, MIN(score) AS worst FROM {table}
