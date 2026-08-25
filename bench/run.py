@@ -29,3 +29,4 @@ QUERIES = {
         SELECT recorded_at, score FROM {table}
         WHERE account_id = 42
           AND recorded_at >= '{start}' AND recorded_at < '{end}'
+        ORDER BY recorded_at
