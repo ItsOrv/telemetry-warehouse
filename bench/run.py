@@ -36,3 +36,5 @@ QUERIES = {
         WHERE recorded_at >= '{recent}'
         GROUP BY account_id HAVING worst < 60
     """,
+    "daily_flood_totals": """
+        SELECT DATE(recorded_at) AS day, SUM(flood_count) AS total
