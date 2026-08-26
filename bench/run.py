@@ -35,3 +35,4 @@ QUERIES = {
         SELECT account_id, MIN(score) AS worst FROM {table}
         WHERE recorded_at >= '{recent}'
         GROUP BY account_id HAVING worst < 60
+    """,
