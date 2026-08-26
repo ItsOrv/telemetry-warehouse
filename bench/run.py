@@ -33,3 +33,4 @@ QUERIES = {
     """,
     "recent_score_drop": """
         SELECT account_id, MIN(score) AS worst FROM {table}
+        WHERE recorded_at >= '{recent}'
