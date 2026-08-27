@@ -38,3 +38,4 @@ QUERIES = {
     """,
     "daily_flood_totals": """
         SELECT DATE(recorded_at) AS day, SUM(flood_count) AS total
+        FROM {table} WHERE recorded_at >= '{start}'
