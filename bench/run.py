@@ -40,3 +40,4 @@ QUERIES = {
         SELECT DATE(recorded_at) AS day, SUM(flood_count) AS total
         FROM {table} WHERE recorded_at >= '{start}'
         GROUP BY day ORDER BY day
+    """,
