@@ -41,3 +41,4 @@ QUERIES = {
         FROM {table} WHERE recorded_at >= '{start}'
         GROUP BY day ORDER BY day
     """,
+}
