@@ -44,3 +44,4 @@ QUERIES = {
 }
 
 
+def mysql(sql: str, database: str = "telemetry", container: str = "mysql-lab",
