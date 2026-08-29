@@ -47,3 +47,5 @@ QUERIES = {
 def mysql(sql: str, database: str = "telemetry", container: str = "mysql-lab",
           password: str = "labpass", timing: bool = False):
     command = [
+        "docker", "exec", "-i", container,
+        "mysql", f"-uroot", f"-p{password}", database, "-N", "-B", "-e", sql,
