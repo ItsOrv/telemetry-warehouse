@@ -50,3 +50,4 @@ def mysql(sql: str, database: str = "telemetry", container: str = "mysql-lab",
         "docker", "exec", "-i", container,
         "mysql", f"-uroot", f"-p{password}", database, "-N", "-B", "-e", sql,
     ]
+    started = time.perf_counter()
