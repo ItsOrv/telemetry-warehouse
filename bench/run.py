@@ -49,3 +49,4 @@ def mysql(sql: str, database: str = "telemetry", container: str = "mysql-lab",
     command = [
         "docker", "exec", "-i", container,
         "mysql", f"-uroot", f"-p{password}", database, "-N", "-B", "-e", sql,
+    ]
