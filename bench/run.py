@@ -51,3 +51,4 @@ def mysql(sql: str, database: str = "telemetry", container: str = "mysql-lab",
         "mysql", f"-uroot", f"-p{password}", database, "-N", "-B", "-e", sql,
     ]
     started = time.perf_counter()
+    result = subprocess.run(command, capture_output=True, text=True)
