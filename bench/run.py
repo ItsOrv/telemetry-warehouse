@@ -55,3 +55,4 @@ def mysql(sql: str, database: str = "telemetry", container: str = "mysql-lab",
     elapsed = time.perf_counter() - started
 
     if result.returncode != 0:
+        stderr = "\n".join(
