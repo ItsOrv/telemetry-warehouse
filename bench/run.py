@@ -57,3 +57,4 @@ def mysql(sql: str, database: str = "telemetry", container: str = "mysql-lab",
     if result.returncode != 0:
         stderr = "\n".join(
             line for line in result.stderr.splitlines() if "password on the command line" not in line
+        )
