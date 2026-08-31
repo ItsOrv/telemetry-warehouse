@@ -58,3 +58,5 @@ def mysql(sql: str, database: str = "telemetry", container: str = "mysql-lab",
         stderr = "\n".join(
             line for line in result.stderr.splitlines() if "password on the command line" not in line
         )
+        raise RuntimeError(f"mysql failed: {stderr}")
+    return (result.stdout, elapsed) if timing else result.stdout
