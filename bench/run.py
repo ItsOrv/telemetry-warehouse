@@ -62,3 +62,4 @@ def mysql(sql: str, database: str = "telemetry", container: str = "mysql-lab",
     return (result.stdout, elapsed) if timing else result.stdout
 
 
+def generate_rows(path: str, accounts: int, days: int, per_hour: int, seed: int = 0):
