@@ -61,3 +61,4 @@ def mysql(sql: str, database: str = "telemetry", container: str = "mysql-lab",
         raise RuntimeError(f"mysql failed: {stderr}")
     return (result.stdout, elapsed) if timing else result.stdout
 
+
