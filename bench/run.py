@@ -66,3 +66,4 @@ def generate_rows(path: str, accounts: int, days: int, per_hour: int, seed: int 
     """Write a TSV for LOAD DATA. Row-at-a-time INSERT would dominate the run."""
     rng = random.Random(seed)
     start = datetime(2026, 6, 16)
+    step = timedelta(minutes=60 // per_hour)
