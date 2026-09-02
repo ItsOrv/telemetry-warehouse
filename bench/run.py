@@ -68,3 +68,4 @@ def generate_rows(path: str, accounts: int, days: int, per_hour: int, seed: int 
     start = datetime(2026, 6, 16)
     step = timedelta(minutes=60 // per_hour)
     total = 0
+
