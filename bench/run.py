@@ -64,3 +64,5 @@ def mysql(sql: str, database: str = "telemetry", container: str = "mysql-lab",
 
 def generate_rows(path: str, accounts: int, days: int, per_hour: int, seed: int = 0):
     """Write a TSV for LOAD DATA. Row-at-a-time INSERT would dominate the run."""
+    rng = random.Random(seed)
+    start = datetime(2026, 6, 16)
