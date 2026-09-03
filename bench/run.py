@@ -72,3 +72,4 @@ def generate_rows(path: str, accounts: int, days: int, per_hour: int, seed: int 
     with open(path, "w", encoding="utf-8") as handle:
         for account in range(1, accounts + 1):
             flood = 0
+            stamp = start
