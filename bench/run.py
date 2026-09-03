@@ -69,3 +69,5 @@ def generate_rows(path: str, accounts: int, days: int, per_hour: int, seed: int 
     step = timedelta(minutes=60 // per_hour)
     total = 0
 
+    with open(path, "w", encoding="utf-8") as handle:
+        for account in range(1, accounts + 1):
