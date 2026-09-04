@@ -77,3 +77,4 @@ def generate_rows(path: str, accounts: int, days: int, per_hour: int, seed: int 
                 level = rng.choices(TRUST_LEVELS, weights=TRUST_WEIGHTS)[0]
                 score = max(0, min(100, int(rng.gauss(SCORE_BY_LEVEL[level], 4))))
                 if level in ("restricted", "cooldown") and rng.random() < 0.05:
+                    flood += 1
