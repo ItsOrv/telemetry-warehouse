@@ -74,3 +74,4 @@ def generate_rows(path: str, accounts: int, days: int, per_hour: int, seed: int 
             flood = 0
             stamp = start
             for _ in range(days * 24 * per_hour):
+                level = rng.choices(TRUST_LEVELS, weights=TRUST_WEIGHTS)[0]
