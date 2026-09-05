@@ -82,3 +82,4 @@ def generate_rows(path: str, accounts: int, days: int, per_hour: int, seed: int 
                     f"{account}\t{stamp.strftime('%Y-%m-%d %H:%M:%S.000')}\t"
                     f"{score}\t{flood}\t0\t{level}\n"
                 )
+                stamp += step
