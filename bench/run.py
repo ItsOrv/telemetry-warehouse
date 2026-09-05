@@ -79,3 +79,4 @@ def generate_rows(path: str, accounts: int, days: int, per_hour: int, seed: int 
                 if level in ("restricted", "cooldown") and rng.random() < 0.05:
                     flood += 1
                 handle.write(
+                    f"{account}\t{stamp.strftime('%Y-%m-%d %H:%M:%S.000')}\t"
