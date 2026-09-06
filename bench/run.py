@@ -84,3 +84,4 @@ def generate_rows(path: str, accounts: int, days: int, per_hour: int, seed: int 
                 )
                 stamp += step
                 total += 1
+    return total
