@@ -91,3 +91,5 @@ def load(table: str, columns: str, path: str, container: str):
     # secure_file_priv confines LOAD DATA INFILE to one directory.
     target = "/var/lib/mysql-files/rows.tsv"
     subprocess.run(["docker", "cp", path, f"{container}:{target}"], check=True,
+                   capture_output=True)
+    mysql(f"LOAD DATA INFILE '{target}' INTO TABLE {table} {columns};", container=container)
