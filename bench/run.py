@@ -89,3 +89,4 @@ def generate_rows(path: str, accounts: int, days: int, per_hour: int, seed: int 
 
 def load(table: str, columns: str, path: str, container: str):
     # secure_file_priv confines LOAD DATA INFILE to one directory.
+    target = "/var/lib/mysql-files/rows.tsv"
