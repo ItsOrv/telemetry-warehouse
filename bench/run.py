@@ -95,3 +95,4 @@ def load(table: str, columns: str, path: str, container: str):
     mysql(f"LOAD DATA INFILE '{target}' INTO TABLE {table} {columns};", container=container)
 
 
+def time_query(sql: str, repeats: int, container: str) -> float:
