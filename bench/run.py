@@ -96,3 +96,4 @@ def load(table: str, columns: str, path: str, container: str):
 
 
 def time_query(sql: str, repeats: int, container: str) -> float:
+    # One warm-up so the comparison is not about who paid for the page cache.
