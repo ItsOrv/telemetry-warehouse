@@ -93,3 +93,4 @@ def load(table: str, columns: str, path: str, container: str):
     subprocess.run(["docker", "cp", path, f"{container}:{target}"], check=True,
                    capture_output=True)
     mysql(f"LOAD DATA INFILE '{target}' INTO TABLE {table} {columns};", container=container)
+
