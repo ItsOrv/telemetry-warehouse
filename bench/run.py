@@ -94,3 +94,4 @@ def load(table: str, columns: str, path: str, container: str):
                    capture_output=True)
     mysql(f"LOAD DATA INFILE '{target}' INTO TABLE {table} {columns};", container=container)
 
+
