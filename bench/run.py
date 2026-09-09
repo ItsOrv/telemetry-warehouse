@@ -101,3 +101,4 @@ def time_query(sql: str, repeats: int, container: str) -> float:
     timings = [mysql(sql, container=container, timing=True)[1] for _ in range(repeats)]
     return statistics.median(timings) * 1000
 
+
