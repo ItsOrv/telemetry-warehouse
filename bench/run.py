@@ -99,3 +99,4 @@ def time_query(sql: str, repeats: int, container: str) -> float:
     # One warm-up so the comparison is not about who paid for the page cache.
     mysql(sql, container=container)
     timings = [mysql(sql, container=container, timing=True)[1] for _ in range(repeats)]
+    return statistics.median(timings) * 1000
