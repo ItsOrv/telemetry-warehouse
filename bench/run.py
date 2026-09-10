@@ -105,3 +105,4 @@ def time_query(sql: str, repeats: int, container: str) -> float:
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--accounts", type=int, default=200)
+    parser.add_argument("--days", type=int, default=40)
