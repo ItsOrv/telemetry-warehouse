@@ -102,3 +102,5 @@ def time_query(sql: str, repeats: int, container: str) -> float:
     return statistics.median(timings) * 1000
 
 
+def main() -> int:
+    parser = argparse.ArgumentParser(description=__doc__)
