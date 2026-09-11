@@ -111,3 +111,4 @@ def main() -> int:
     parser.add_argument("--container", default="mysql-lab")
     parser.add_argument("--out")
     args = parser.parse_args()
+
