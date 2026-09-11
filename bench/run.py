@@ -108,3 +108,5 @@ def main() -> int:
     parser.add_argument("--days", type=int, default=40)
     parser.add_argument("--per-hour", type=int, default=12)
     parser.add_argument("--repeats", type=int, default=5)
+    parser.add_argument("--container", default="mysql-lab")
+    parser.add_argument("--out")
