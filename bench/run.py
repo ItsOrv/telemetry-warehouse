@@ -112,3 +112,4 @@ def main() -> int:
     parser.add_argument("--out")
     args = parser.parse_args()
 
+    path = "/tmp/telemetry_rows.tsv"
