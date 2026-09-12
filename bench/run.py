@@ -113,3 +113,5 @@ def main() -> int:
     args = parser.parse_args()
 
     path = "/tmp/telemetry_rows.tsv"
+    print("generating rows...", flush=True)
+    rows = generate_rows(path, args.accounts, args.days, args.per_hour)
