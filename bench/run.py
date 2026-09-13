@@ -116,3 +116,4 @@ def main() -> int:
     print("generating rows...", flush=True)
     rows = generate_rows(path, args.accounts, args.days, args.per_hour)
     size_mb = os.path.getsize(path) / 1024 / 1024
+    print(f"{rows:,} rows ({size_mb:.0f} MB)", flush=True)
