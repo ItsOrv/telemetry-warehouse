@@ -118,3 +118,4 @@ def main() -> int:
     size_mb = os.path.getsize(path) / 1024 / 1024
     print(f"{rows:,} rows ({size_mb:.0f} MB)", flush=True)
 
+    for script in ("01_naive.sql", "02_tuned.sql", "03_rollup.sql"):
