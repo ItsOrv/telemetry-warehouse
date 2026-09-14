@@ -123,3 +123,4 @@ def main() -> int:
             mysql(handle.read(), container=args.container)
     print("schemas created", flush=True)
 
+    columns = "(account_id, recorded_at, score, flood_count, spam_reports, trust_level)"
