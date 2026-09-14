@@ -124,3 +124,5 @@ def main() -> int:
     print("schemas created", flush=True)
 
     columns = "(account_id, recorded_at, score, flood_count, spam_reports, trust_level)"
+    for table in ("health_naive", "health_tuned"):
+        started = time.perf_counter()
