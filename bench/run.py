@@ -127,3 +127,4 @@ def main() -> int:
     for table in ("health_naive", "health_tuned"):
         started = time.perf_counter()
         load(table, columns, path, args.container)
+        print(f"loaded {table} in {time.perf_counter() - started:.1f}s", flush=True)
