@@ -129,3 +129,4 @@ def main() -> int:
         load(table, columns, path, args.container)
         print(f"loaded {table} in {time.perf_counter() - started:.1f}s", flush=True)
 
+    sizes = {}
