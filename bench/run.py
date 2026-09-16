@@ -130,3 +130,5 @@ def main() -> int:
         print(f"loaded {table} in {time.perf_counter() - started:.1f}s", flush=True)
 
     sizes = {}
+    for table in ("health_naive", "health_tuned"):
+        output = mysql(
