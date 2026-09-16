@@ -132,3 +132,4 @@ def main() -> int:
     sizes = {}
     for table in ("health_naive", "health_tuned"):
         output = mysql(
+            "SELECT ROUND((data_length + index_length)/1024/1024) FROM information_schema.tables "
