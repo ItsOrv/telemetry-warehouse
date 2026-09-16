@@ -133,3 +133,4 @@ def main() -> int:
     for table in ("health_naive", "health_tuned"):
         output = mysql(
             "SELECT ROUND((data_length + index_length)/1024/1024) FROM information_schema.tables "
+            f"WHERE table_schema='telemetry' AND table_name='{table}'",
