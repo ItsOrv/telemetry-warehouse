@@ -135,3 +135,5 @@ def main() -> int:
             "SELECT ROUND((data_length + index_length)/1024/1024) FROM information_schema.tables "
             f"WHERE table_schema='telemetry' AND table_name='{table}'",
             container=args.container,
+        )
+        sizes[table] = int(output.strip() or 0)
