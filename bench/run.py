@@ -138,3 +138,4 @@ def main() -> int:
         )
         sizes[table] = int(output.strip() or 0)
 
+    window = {
