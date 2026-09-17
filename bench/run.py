@@ -139,3 +139,4 @@ def main() -> int:
         sizes[table] = int(output.strip() or 0)
 
     window = {
+        "start": "2026-06-16 00:00:00",
