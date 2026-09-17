@@ -137,3 +137,4 @@ def main() -> int:
             container=args.container,
         )
         sizes[table] = int(output.strip() or 0)
+
