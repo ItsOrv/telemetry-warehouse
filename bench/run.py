@@ -148,3 +148,4 @@ def main() -> int:
     for name, template in QUERIES.items():
         row = {}
         for table in ("health_naive", "health_tuned"):
+            sql = template.format(table=table, **window)
