@@ -145,3 +145,4 @@ def main() -> int:
     }
 
     results = {}
+    for name, template in QUERIES.items():
