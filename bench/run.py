@@ -146,3 +146,5 @@ def main() -> int:
 
     results = {}
     for name, template in QUERIES.items():
+        row = {}
+        for table in ("health_naive", "health_tuned"):
