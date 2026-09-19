@@ -144,3 +144,4 @@ def main() -> int:
         "recent": "2026-07-24 00:00:00",
     }
 
+    results = {}
