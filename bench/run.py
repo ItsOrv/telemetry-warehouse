@@ -152,3 +152,5 @@ def main() -> int:
             row[table] = round(time_query(sql, args.repeats, args.container), 1)
         row["speedup"] = round(row["health_naive"] / row["health_tuned"], 2)
         results[name] = row
+        print(f"{name:22} naive {row['health_naive']:8.1f}ms   tuned {row['health_tuned']:8.1f}ms"
+              f"   {row['speedup']:5.2f}x", flush=True)
