@@ -151,3 +151,4 @@ def main() -> int:
             sql = template.format(table=table, **window)
             row[table] = round(time_query(sql, args.repeats, args.container), 1)
         row["speedup"] = round(row["health_naive"] / row["health_tuned"], 2)
+        results[name] = row
