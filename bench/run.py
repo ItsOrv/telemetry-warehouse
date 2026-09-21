@@ -156,3 +156,4 @@ def main() -> int:
               f"   {row['speedup']:5.2f}x", flush=True)
 
     print("\nrefreshing the daily rollup...", flush=True)
+    _, elapsed = mysql("CALL refresh_health_daily('2026-06-20')", container=args.container, timing=True)
