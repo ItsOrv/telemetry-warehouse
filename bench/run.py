@@ -161,3 +161,4 @@ def main() -> int:
     rollup_ms = time_query(rollup_sql, args.repeats, args.container)
     direct_sql = QUERIES["daily_flood_totals"].format(table="health_tuned", **window)
     direct_ms = time_query(direct_sql, args.repeats, args.container)
+
