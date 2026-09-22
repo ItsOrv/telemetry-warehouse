@@ -159,3 +159,4 @@ def main() -> int:
     _, elapsed = mysql("CALL refresh_health_daily('2026-06-20')", container=args.container, timing=True)
     rollup_sql = "SELECT day, SUM(flood_delta) FROM health_daily WHERE day='2026-06-20' GROUP BY day"
     rollup_ms = time_query(rollup_sql, args.repeats, args.container)
+    direct_sql = QUERIES["daily_flood_totals"].format(table="health_tuned", **window)
