@@ -162,3 +162,4 @@ def main() -> int:
     direct_sql = QUERIES["daily_flood_totals"].format(table="health_tuned", **window)
     direct_ms = time_query(direct_sql, args.repeats, args.container)
 
+    payload = {
