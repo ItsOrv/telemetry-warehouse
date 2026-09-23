@@ -163,3 +163,5 @@ def main() -> int:
     direct_ms = time_query(direct_sql, args.repeats, args.container)
 
     payload = {
+        "rows": rows,
+        "accounts": args.accounts,
