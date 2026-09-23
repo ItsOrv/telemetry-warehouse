@@ -165,3 +165,4 @@ def main() -> int:
     payload = {
         "rows": rows,
         "accounts": args.accounts,
+        "days": args.days,
