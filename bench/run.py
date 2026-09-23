@@ -167,3 +167,4 @@ def main() -> int:
         "accounts": args.accounts,
         "days": args.days,
         "table_size_mb": sizes,
+        "queries": results,
