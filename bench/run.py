@@ -168,3 +168,5 @@ def main() -> int:
         "days": args.days,
         "table_size_mb": sizes,
         "queries": results,
+        "rollup": {
+            "refresh_seconds": round(elapsed, 2),
