@@ -170,3 +170,4 @@ def main() -> int:
         "queries": results,
         "rollup": {
             "refresh_seconds": round(elapsed, 2),
+            "read_from_rollup_ms": round(rollup_ms, 1),
