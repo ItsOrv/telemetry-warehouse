@@ -176,3 +176,4 @@ def main() -> int:
     }
     print(json.dumps(payload["rollup"], indent=2))
     print(f"\ntable size: naive {sizes['health_naive']} MB, tuned {sizes['health_tuned']} MB")
+
