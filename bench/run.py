@@ -172,3 +172,4 @@ def main() -> int:
             "refresh_seconds": round(elapsed, 2),
             "read_from_rollup_ms": round(rollup_ms, 1),
             "read_from_base_ms": round(direct_ms, 1),
+        },
