@@ -174,3 +174,5 @@ def main() -> int:
             "read_from_base_ms": round(direct_ms, 1),
         },
     }
+    print(json.dumps(payload["rollup"], indent=2))
+    print(f"\ntable size: naive {sizes['health_naive']} MB, tuned {sizes['health_tuned']} MB")
