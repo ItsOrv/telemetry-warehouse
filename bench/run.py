@@ -181,3 +181,4 @@ def main() -> int:
         with open(args.out, "w", encoding="utf-8") as handle:
             json.dump(payload, handle, indent=2)
     return 0
+
