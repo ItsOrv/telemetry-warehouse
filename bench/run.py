@@ -178,3 +178,4 @@ def main() -> int:
     print(f"\ntable size: naive {sizes['health_naive']} MB, tuned {sizes['health_tuned']} MB")
 
     if args.out:
+        with open(args.out, "w", encoding="utf-8") as handle:
