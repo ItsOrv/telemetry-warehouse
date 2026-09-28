@@ -3,3 +3,5 @@
 These are not timing tests. They check the things the benchmark's numbers rest
 on: that the rollup agrees with the base table, that it can be re-run safely,
 and that the queries actually reach the indexes they were designed for.
+"""
+from __future__ import annotations
