@@ -6,3 +6,4 @@ and that the queries actually reach the indexes they were designed for.
 """
 from __future__ import annotations
 
+import os
