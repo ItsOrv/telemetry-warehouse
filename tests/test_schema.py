@@ -12,3 +12,4 @@ import sys
 
 import pytest
 
+CONTAINER = os.environ.get("MYSQL_CONTAINER", "mysql-lab")
