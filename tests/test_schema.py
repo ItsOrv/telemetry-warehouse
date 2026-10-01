@@ -17,3 +17,4 @@ PASSWORD = os.environ.get("MYSQL_PASSWORD", "labpass")
 DATABASE = os.environ.get("MYSQL_DATABASE", "telemetry")
 HOST = os.environ.get("MYSQL_HOST")
 
+
