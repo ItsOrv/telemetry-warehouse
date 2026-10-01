@@ -16,3 +16,4 @@ CONTAINER = os.environ.get("MYSQL_CONTAINER", "mysql-lab")
 PASSWORD = os.environ.get("MYSQL_PASSWORD", "labpass")
 DATABASE = os.environ.get("MYSQL_DATABASE", "telemetry")
 HOST = os.environ.get("MYSQL_HOST")
+
