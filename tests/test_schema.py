@@ -13,3 +13,4 @@ import sys
 import pytest
 
 CONTAINER = os.environ.get("MYSQL_CONTAINER", "mysql-lab")
+PASSWORD = os.environ.get("MYSQL_PASSWORD", "labpass")
