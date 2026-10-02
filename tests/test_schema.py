@@ -18,3 +18,4 @@ DATABASE = os.environ.get("MYSQL_DATABASE", "telemetry")
 HOST = os.environ.get("MYSQL_HOST")
 
 
+def mysql(sql: str) -> str:
