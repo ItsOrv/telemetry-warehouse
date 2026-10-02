@@ -20,3 +20,5 @@ HOST = os.environ.get("MYSQL_HOST")
 
 def mysql(sql: str) -> str:
     if HOST:
+        command = ["mysql", f"-h{HOST}", "-uroot", f"-p{PASSWORD}", DATABASE, "-N", "-B", "-e", sql]
+    else:
