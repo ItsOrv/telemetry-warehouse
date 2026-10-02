@@ -19,3 +19,4 @@ HOST = os.environ.get("MYSQL_HOST")
 
 
 def mysql(sql: str) -> str:
+    if HOST:
