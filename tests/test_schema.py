@@ -22,3 +22,4 @@ def mysql(sql: str) -> str:
     if HOST:
         command = ["mysql", f"-h{HOST}", "-uroot", f"-p{PASSWORD}", DATABASE, "-N", "-B", "-e", sql]
     else:
+        command = ["docker", "exec", "-i", CONTAINER,
