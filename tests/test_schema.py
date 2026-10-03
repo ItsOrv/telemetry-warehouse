@@ -25,3 +25,5 @@ def mysql(sql: str) -> str:
         command = ["docker", "exec", "-i", CONTAINER,
                    "mysql", "-uroot", f"-p{PASSWORD}", DATABASE, "-N", "-B", "-e", sql]
 
+    result = subprocess.run(command, capture_output=True, text=True)
+    if result.returncode != 0:
