@@ -27,3 +27,4 @@ def mysql(sql: str) -> str:
 
     result = subprocess.run(command, capture_output=True, text=True)
     if result.returncode != 0:
+        stderr = "\n".join(
