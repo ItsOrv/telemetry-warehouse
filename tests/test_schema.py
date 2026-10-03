@@ -24,3 +24,4 @@ def mysql(sql: str) -> str:
     else:
         command = ["docker", "exec", "-i", CONTAINER,
                    "mysql", "-uroot", f"-p{PASSWORD}", DATABASE, "-N", "-B", "-e", sql]
+
