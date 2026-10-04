@@ -30,3 +30,4 @@ def mysql(sql: str) -> str:
         stderr = "\n".join(
             line for line in result.stderr.splitlines()
             if "password on the command line" not in line
+        )
