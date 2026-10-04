@@ -31,3 +31,5 @@ def mysql(sql: str) -> str:
             line for line in result.stderr.splitlines()
             if "password on the command line" not in line
         )
+        raise RuntimeError(stderr)
+    return result.stdout.strip()
