@@ -33,3 +33,4 @@ def mysql(sql: str) -> str:
         )
         raise RuntimeError(stderr)
     return result.stdout.strip()
+
