@@ -35,3 +35,4 @@ def mysql(sql: str) -> str:
     return result.stdout.strip()
 
 
+@pytest.fixture(scope="session", autouse=True)
