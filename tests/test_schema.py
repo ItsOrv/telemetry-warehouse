@@ -36,3 +36,4 @@ def mysql(sql: str) -> str:
 
 
 @pytest.fixture(scope="session", autouse=True)
+def seeded():
