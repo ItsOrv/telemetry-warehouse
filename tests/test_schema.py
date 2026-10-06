@@ -37,3 +37,5 @@ def mysql(sql: str) -> str:
 
 @pytest.fixture(scope="session", autouse=True)
 def seeded():
+    """A small dataset, built in SQL so the tests need nothing but MySQL."""
+    for script in ("01_naive.sql", "02_tuned.sql", "03_rollup.sql"):
