@@ -45,3 +45,4 @@ def seeded():
     mysql(
         """
         INSERT INTO health_tuned (account_id, recorded_at, score, flood_count, spam_reports, trust_level)
+        VALUES
