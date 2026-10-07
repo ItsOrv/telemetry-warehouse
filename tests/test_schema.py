@@ -42,3 +42,5 @@ def seeded():
         with open(os.path.join("schema", script), encoding="utf-8") as handle:
             mysql(handle.read())
 
+    mysql(
+        """
