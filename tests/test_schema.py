@@ -41,3 +41,4 @@ def seeded():
     for script in ("01_naive.sql", "02_tuned.sql", "03_rollup.sql"):
         with open(os.path.join("schema", script), encoding="utf-8") as handle:
             mysql(handle.read())
+
