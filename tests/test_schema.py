@@ -46,3 +46,4 @@ def seeded():
         """
         INSERT INTO health_tuned (account_id, recorded_at, score, flood_count, spam_reports, trust_level)
         VALUES
+          (1, '2026-06-20 00:00:00', 85, 0, 0, 'trusted'),
