@@ -58,3 +58,4 @@ def seeded():
     yield
 
 
+def test_rollup_matches_the_base_table():
