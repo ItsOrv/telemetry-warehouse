@@ -63,3 +63,4 @@ def test_rollup_matches_the_base_table():
     rolled = mysql("SELECT samples, min_score, flood_delta FROM health_daily "
                    "WHERE day='2026-06-20' AND account_id=1")
     direct = mysql(
+        "SELECT COUNT(*), MIN(score), MAX(flood_count)-MIN(flood_count) FROM health_tuned "
