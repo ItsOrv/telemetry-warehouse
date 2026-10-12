@@ -67,3 +67,4 @@ def test_rollup_matches_the_base_table():
         "WHERE account_id=1 AND recorded_at >= '2026-06-20' AND recorded_at < '2026-06-21'"
     )
     assert rolled == direct
+
