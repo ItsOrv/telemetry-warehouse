@@ -70,3 +70,5 @@ def test_rollup_matches_the_base_table():
 
 
 def test_rollup_is_idempotent():
+    mysql("CALL refresh_health_daily('2026-06-20')")
+    first = mysql("SELECT COUNT(*) FROM health_daily WHERE day='2026-06-20'")
