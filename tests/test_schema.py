@@ -78,3 +78,4 @@ def test_rollup_is_idempotent():
     assert first == second == "2"
 
 
+def test_rollup_excludes_the_next_day():
