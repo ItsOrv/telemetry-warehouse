@@ -76,3 +76,5 @@ def test_rollup_is_idempotent():
     second = mysql("SELECT COUNT(*) FROM health_daily WHERE day='2026-06-20'")
 
     assert first == second == "2"
+
+
