@@ -80,3 +80,4 @@ def test_rollup_is_idempotent():
 
 def test_rollup_excludes_the_next_day():
     """The window is half-open; a sample at midnight belongs to the next day."""
+    mysql("CALL refresh_health_daily('2026-06-20')")
