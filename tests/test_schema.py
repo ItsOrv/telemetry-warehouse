@@ -79,3 +79,4 @@ def test_rollup_is_idempotent():
 
 
 def test_rollup_excludes_the_next_day():
+    """The window is half-open; a sample at midnight belongs to the next day."""
