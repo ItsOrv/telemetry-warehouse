@@ -84,3 +84,4 @@ def test_rollup_excludes_the_next_day():
     samples = mysql("SELECT samples FROM health_daily WHERE day='2026-06-20' AND account_id=1")
     assert samples == "4"
 
+
