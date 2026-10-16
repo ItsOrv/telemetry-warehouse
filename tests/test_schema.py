@@ -85,3 +85,4 @@ def test_rollup_excludes_the_next_day():
     assert samples == "4"
 
 
+def test_worst_trust_uses_enum_order():
