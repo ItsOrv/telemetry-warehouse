@@ -86,3 +86,4 @@ def test_rollup_excludes_the_next_day():
 
 
 def test_worst_trust_uses_enum_order():
+    """MAX over the ENUM must give the worst level, not the alphabetical last."""
