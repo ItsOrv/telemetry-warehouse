@@ -89,3 +89,4 @@ def test_worst_trust_uses_enum_order():
     """MAX over the ENUM must give the worst level, not the alphabetical last."""
     mysql("CALL refresh_health_daily('2026-06-20')")
     worst = mysql("SELECT worst_trust FROM health_daily WHERE day='2026-06-20' AND account_id=1")
+    assert worst == "restricted"
