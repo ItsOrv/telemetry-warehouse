@@ -92,3 +92,5 @@ def test_worst_trust_uses_enum_order():
     assert worst == "restricted"
 
 
+def test_latest_per_account_uses_the_clustered_key():
+    plan = mysql("EXPLAIN SELECT account_id, MAX(recorded_at) FROM health_tuned GROUP BY account_id")
