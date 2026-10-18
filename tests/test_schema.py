@@ -95,3 +95,4 @@ def test_worst_trust_uses_enum_order():
 def test_latest_per_account_uses_the_clustered_key():
     plan = mysql("EXPLAIN SELECT account_id, MAX(recorded_at) FROM health_tuned GROUP BY account_id")
     assert "PRIMARY" in plan
+    # The whole point of the clustered key: MySQL jumps between accounts
