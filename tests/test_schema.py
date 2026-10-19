@@ -100,3 +100,4 @@ def test_latest_per_account_uses_the_clustered_key():
     assert "index for group-by" in plan
 
 
+def test_naive_latest_per_account_scans_everything():
