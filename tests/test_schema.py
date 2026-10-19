@@ -98,3 +98,5 @@ def test_latest_per_account_uses_the_clustered_key():
     # The whole point of the clustered key: MySQL jumps between accounts
     # instead of reading every row.
     assert "index for group-by" in plan
+
+
