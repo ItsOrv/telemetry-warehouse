@@ -103,3 +103,5 @@ def test_latest_per_account_uses_the_clustered_key():
 def test_naive_latest_per_account_scans_everything():
     plan = mysql("SELECT COUNT(*) FROM health_naive")
     if plan == "0":
+        pytest.skip("naive table is empty; run the benchmark to populate it")
+    explain = mysql("EXPLAIN SELECT account_id, MAX(recorded_at) FROM health_naive GROUP BY account_id")
