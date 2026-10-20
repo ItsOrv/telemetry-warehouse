@@ -105,3 +105,4 @@ def test_naive_latest_per_account_scans_everything():
     if plan == "0":
         pytest.skip("naive table is empty; run the benchmark to populate it")
     explain = mysql("EXPLAIN SELECT account_id, MAX(recorded_at) FROM health_naive GROUP BY account_id")
+    assert "index for group-by" not in explain
