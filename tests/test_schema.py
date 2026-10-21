@@ -108,3 +108,4 @@ def test_naive_latest_per_account_scans_everything():
     assert "index for group-by" not in explain
 
 
+def test_time_range_query_is_covered():
