@@ -112,3 +112,4 @@ def test_time_range_query_is_covered():
     plan = mysql(
         "EXPLAIN SELECT DATE(recorded_at), SUM(flood_count) FROM health_tuned "
         "WHERE recorded_at >= '2026-06-16' GROUP BY 1"
+    )
