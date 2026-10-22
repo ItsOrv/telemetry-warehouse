@@ -111,3 +111,4 @@ def test_naive_latest_per_account_scans_everything():
 def test_time_range_query_is_covered():
     plan = mysql(
         "EXPLAIN SELECT DATE(recorded_at), SUM(flood_count) FROM health_tuned "
+        "WHERE recorded_at >= '2026-06-16' GROUP BY 1"
