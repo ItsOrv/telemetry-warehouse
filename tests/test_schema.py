@@ -114,3 +114,4 @@ def test_time_range_query_is_covered():
         "WHERE recorded_at >= '2026-06-16' GROUP BY 1"
     )
     assert "idx_time_flood" in plan
+    # Covered, but still a temporary table: DATE() on the indexed column means
