@@ -115,3 +115,5 @@ def test_time_range_query_is_covered():
     )
     assert "idx_time_flood" in plan
     # Covered, but still a temporary table: DATE() on the indexed column means
+    # the grouping cannot ride the index order. This is why the rollup exists.
+    assert "Using index" in plan
