@@ -118,3 +118,4 @@ def test_time_range_query_is_covered():
     # the grouping cannot ride the index order. This is why the rollup exists.
     assert "Using index" in plan
 
+
