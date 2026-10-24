@@ -120,3 +120,5 @@ def test_time_range_query_is_covered():
 
 
 def test_trust_level_is_an_enum_not_a_string():
+    column_type = mysql(
+        "SELECT column_type FROM information_schema.columns "
