@@ -123,3 +123,4 @@ def test_trust_level_is_an_enum_not_a_string():
     column_type = mysql(
         "SELECT column_type FROM information_schema.columns "
         f"WHERE table_schema='{DATABASE}' AND table_name='health_tuned' AND column_name='trust_level'"
+    )
