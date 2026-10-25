@@ -125,3 +125,4 @@ def test_trust_level_is_an_enum_not_a_string():
         f"WHERE table_schema='{DATABASE}' AND table_name='health_tuned' AND column_name='trust_level'"
     )
     assert column_type.startswith("enum(")
+
