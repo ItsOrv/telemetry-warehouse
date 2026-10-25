@@ -128,3 +128,4 @@ def test_trust_level_is_an_enum_not_a_string():
 
 
 def test_primary_key_is_account_then_time():
+    columns = mysql(
