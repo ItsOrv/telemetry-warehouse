@@ -133,3 +133,4 @@ def test_primary_key_is_account_then_time():
         f"WHERE table_schema='{DATABASE}' AND table_name='health_tuned' "
         "AND constraint_name='PRIMARY' ORDER BY ordinal_position"
     ).split()
+    assert columns == ["account_id", "recorded_at"]
