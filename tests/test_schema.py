@@ -130,3 +130,4 @@ def test_trust_level_is_an_enum_not_a_string():
 def test_primary_key_is_account_then_time():
     columns = mysql(
         "SELECT column_name FROM information_schema.key_column_usage "
+        f"WHERE table_schema='{DATABASE}' AND table_name='health_tuned' "
