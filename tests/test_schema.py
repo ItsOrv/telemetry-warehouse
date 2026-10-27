@@ -136,3 +136,4 @@ def test_primary_key_is_account_then_time():
     assert columns == ["account_id", "recorded_at"]
 
 
+def test_duplicate_sample_is_rejected():
