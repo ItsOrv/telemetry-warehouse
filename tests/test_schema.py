@@ -137,3 +137,5 @@ def test_primary_key_is_account_then_time():
 
 
 def test_duplicate_sample_is_rejected():
+    """One reading per account per instant; the primary key enforces it."""
+    with pytest.raises(RuntimeError, match="Duplicate"):
