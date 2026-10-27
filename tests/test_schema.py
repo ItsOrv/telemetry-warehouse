@@ -135,3 +135,4 @@ def test_primary_key_is_account_then_time():
     ).split()
     assert columns == ["account_id", "recorded_at"]
 
+
