@@ -141,3 +141,4 @@ def test_duplicate_sample_is_rejected():
     with pytest.raises(RuntimeError, match="Duplicate"):
         mysql(
             "INSERT INTO health_tuned (account_id, recorded_at, score, flood_count, spam_reports, trust_level) "
+            "VALUES (1, '2026-06-20 00:00:00', 50, 0, 0, 'cautious')"
