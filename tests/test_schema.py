@@ -140,3 +140,4 @@ def test_duplicate_sample_is_rejected():
     """One reading per account per instant; the primary key enforces it."""
     with pytest.raises(RuntimeError, match="Duplicate"):
         mysql(
+            "INSERT INTO health_tuned (account_id, recorded_at, score, flood_count, spam_reports, trust_level) "
