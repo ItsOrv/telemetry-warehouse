@@ -9,3 +9,5 @@ jobs:
   test:
     runs-on: ubuntu-latest
 
+    services:
+      mysql:
