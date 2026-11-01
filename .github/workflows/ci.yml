@@ -16,3 +16,4 @@ jobs:
           MYSQL_ROOT_PASSWORD: labpass
           MYSQL_DATABASE: telemetry
         ports:
+          - 3306:3306
