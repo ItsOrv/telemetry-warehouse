@@ -19,3 +19,4 @@ jobs:
           - 3306:3306
         options: >-
           --health-cmd="mysqladmin ping -h127.0.0.1 -uroot -plabpass"
+          --health-interval=10s
