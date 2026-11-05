@@ -33,3 +33,4 @@ jobs:
       - run: pip install pytest
 
       - name: Run schema tests
+        env:
