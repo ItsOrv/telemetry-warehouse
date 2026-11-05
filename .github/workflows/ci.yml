@@ -31,3 +31,5 @@ jobs:
           python-version: '3.12'
 
       - run: pip install pytest
+
+      - name: Run schema tests
