@@ -36,3 +36,5 @@ jobs:
         env:
           MYSQL_HOST: 127.0.0.1
           MYSQL_PASSWORD: labpass
+          MYSQL_DATABASE: telemetry
+        run: pytest -q
