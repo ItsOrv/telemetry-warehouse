@@ -4,3 +4,4 @@ A MySQL schema for account health telemetry, and the benchmark that says why it
 is shaped the way it is.
 
 The pool I run samples every account every five minutes. At 155 accounts that
+is 1.27M rows in 40 days; at 1,000 accounts it is roughly 75M rows a year. The
