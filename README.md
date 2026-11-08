@@ -6,3 +6,4 @@ is shaped the way it is.
 The pool I run samples every account every five minutes. At 155 accounts that
 is 1.27M rows in 40 days; at 1,000 accounts it is roughly 75M rows a year. The
 first version of the table was whatever came out of writing down the fields.
+This is what it should have been, measured rather than asserted.
