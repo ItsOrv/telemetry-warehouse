@@ -9,3 +9,4 @@ first version of the table was whatever came out of writing down the fields.
 This is what it should have been, measured rather than asserted.
 
 ## The four queries
+
