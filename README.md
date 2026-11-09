@@ -11,3 +11,4 @@ This is what it should have been, measured rather than asserted.
 ## The four queries
 
 Schema decisions only mean something against a read pattern. These are the ones
+the table actually serves:
