@@ -18,3 +18,5 @@ the table actually serves:
 3. **accounts whose score fell recently** — alerting, every minute
 4. **daily flood totals across the pool** — reporting
 
+## Results
+
