@@ -21,3 +21,4 @@ the table actually serves:
 ## Results
 
 2.3M rows, 200 accounts × 40 days at 12 samples an hour, MySQL 8.0.46, median of
+5 runs against a warm buffer pool:
