@@ -26,3 +26,4 @@ the table actually serves:
 | query | naive | tuned | |
 |---|---|---|---|
 | latest per account | 9,793 ms | 111 ms | **88×** |
+| one account, one week | 150 ms | 93 ms | 1.6× |
