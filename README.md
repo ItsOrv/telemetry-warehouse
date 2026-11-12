@@ -27,3 +27,4 @@ the table actually serves:
 |---|---|---|---|
 | latest per account | 9,793 ms | 111 ms | **88×** |
 | one account, one week | 150 ms | 93 ms | 1.6× |
+| recent score drop | 10,576 ms | 326 ms | **32×** |
