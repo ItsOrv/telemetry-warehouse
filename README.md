@@ -24,3 +24,5 @@ the table actually serves:
 5 runs against a warm buffer pool:
 
 | query | naive | tuned | |
+|---|---|---|---|
+| latest per account | 9,793 ms | 111 ms | **88×** |
