@@ -31,3 +31,4 @@ the table actually serves:
 | daily flood totals | 1,158 ms | 1,049 ms | 1.1× |
 
 | | naive | tuned |
+|---|---|---|
