@@ -34,3 +34,4 @@ the table actually serves:
 |---|---|---|
 | table + indexes | 171 MB | 108 MB |
 
+```bash
