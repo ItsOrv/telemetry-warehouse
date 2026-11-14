@@ -33,3 +33,4 @@ the table actually serves:
 | | naive | tuned |
 |---|---|---|
 | table + indexes | 171 MB | 108 MB |
+
