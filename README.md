@@ -38,3 +38,4 @@ the table actually serves:
 python bench/run.py --accounts 200 --days 40 --out results.json
 ```
 
+## What made the difference
