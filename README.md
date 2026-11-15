@@ -40,3 +40,5 @@ python bench/run.py --accounts 200 --days 40 --out results.json
 
 ## What made the difference
 
+**The primary key.** InnoDB clusters rows on the primary key, so making it
+`(account_id, recorded_at)` stores each account's history physically together
