@@ -45,3 +45,4 @@ python bench/run.py --accounts 200 --days 40 --out results.json
 instead of scattering it across the table in insertion order. That is the 88×:
 
 ```
+naive:  type: index  key: idx_account  rows: 2295846  Extra: NULL
