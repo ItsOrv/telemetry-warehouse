@@ -46,3 +46,5 @@ instead of scattering it across the table in insertion order. That is the 88×:
 
 ```
 naive:  type: index  key: idx_account  rows: 2295846  Extra: NULL
+tuned:  type: range  key: PRIMARY      rows: 202      Extra: Using index for group-by
+```
