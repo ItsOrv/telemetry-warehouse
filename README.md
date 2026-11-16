@@ -43,3 +43,4 @@ python bench/run.py --accounts 200 --days 40 --out results.json
 **The primary key.** InnoDB clusters rows on the primary key, so making it
 `(account_id, recorded_at)` stores each account's history physically together
 instead of scattering it across the table in insertion order. That is the 88×:
+
