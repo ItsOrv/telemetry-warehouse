@@ -49,3 +49,4 @@ naive:  type: index  key: idx_account  rows: 2295846  Extra: NULL
 tuned:  type: range  key: PRIMARY      rows: 202      Extra: Using index for group-by
 ```
 
+202 rows instead of 2.3M. MySQL can skip from one account's last entry to the
