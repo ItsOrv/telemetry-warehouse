@@ -50,3 +50,4 @@ tuned:  type: range  key: PRIMARY      rows: 202      Extra: Using index for gro
 ```
 
 202 rows instead of 2.3M. MySQL can skip from one account's last entry to the
+next without reading what is in between.
