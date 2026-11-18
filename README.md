@@ -53,3 +53,4 @@ tuned:  type: range  key: PRIMARY      rows: 202      Extra: Using index for gro
 next without reading what is in between.
 
 **ENUM instead of VARCHAR.** Four possible trust levels, one byte instead of a
+string per row. That is most of the 171 MB → 108 MB, and smaller rows mean more
