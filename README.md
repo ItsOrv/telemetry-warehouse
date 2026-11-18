@@ -54,3 +54,4 @@ next without reading what is in between.
 
 **ENUM instead of VARCHAR.** Four possible trust levels, one byte instead of a
 string per row. That is most of the 171 MB → 108 MB, and smaller rows mean more
+of the table fits in the buffer pool.
