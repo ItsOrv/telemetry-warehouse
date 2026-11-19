@@ -57,3 +57,5 @@ string per row. That is most of the 171 MB → 108 MB, and smaller rows mean mor
 of the table fits in the buffer pool.
 
 ## What did not work
+
+Query 4 barely moved — 1.1× — despite a covering index on
