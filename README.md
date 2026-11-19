@@ -60,3 +60,4 @@ of the table fits in the buffer pool.
 
 Query 4 barely moved — 1.1× — despite a covering index on
 `(recorded_at, flood_count)`. The plan says why:
+
