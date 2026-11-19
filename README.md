@@ -56,3 +56,4 @@ next without reading what is in between.
 string per row. That is most of the 171 MB → 108 MB, and smaller rows mean more
 of the table fits in the buffer pool.
 
+## What did not work
