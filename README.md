@@ -62,3 +62,5 @@ Query 4 barely moved — 1.1× — despite a covering index on
 `(recorded_at, flood_count)`. The plan says why:
 
 ```
+key: idx_time_flood  rows: 1149120  Extra: Using where; Using index; Using temporary
+```
