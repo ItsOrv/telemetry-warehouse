@@ -66,3 +66,4 @@ key: idx_time_flood  rows: 1149120  Extra: Using where; Using index; Using tempo
 ```
 
 The index is used and covers the query, but `DATE(recorded_at)` is a function
+on the indexed column, so the grouping cannot ride the index order and MySQL
