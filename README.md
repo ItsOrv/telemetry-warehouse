@@ -68,3 +68,5 @@ key: idx_time_flood  rows: 1149120  Extra: Using where; Using index; Using tempo
 The index is used and covers the query, but `DATE(recorded_at)` is a function
 on the indexed column, so the grouping cannot ride the index order and MySQL
 builds a temporary table over 1.1M entries anyway. No index fixes that; the
+query asks for a day's aggregate and the table stores five-minute samples.
+
