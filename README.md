@@ -71,3 +71,4 @@ builds a temporary table over 1.1M entries anyway. No index fixes that; the
 query asks for a day's aggregate and the table stores five-minute samples.
 
 The fix is to stop asking. `refresh_health_daily` rolls a day into one row per
+account:
