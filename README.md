@@ -79,3 +79,5 @@ account:
 | read it from the rollup | 97 ms |
 | cost to refresh one day | 0.31 s |
 
+The procedure deletes and reinserts the target day, so re-running it is safe and
+backfilling is a loop over dates rather than a separate code path.
