@@ -76,3 +76,4 @@ account:
 | | |
 |---|---|
 | read the day from the base table | 984 ms |
+| read it from the rollup | 97 ms |
