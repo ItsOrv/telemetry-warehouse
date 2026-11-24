@@ -82,3 +82,4 @@ account:
 The procedure deletes and reinserts the target day, so re-running it is safe and
 backfilling is a loop over dates rather than a separate code path.
 
+## A gotcha worth knowing
