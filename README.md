@@ -88,3 +88,4 @@ backfilling is a loop over dates rather than a separate code path.
 Rolling up an account that went `trusted → cautious → restricted` with
 `MAX(trust_level)` returns `trusted`, because it sorts last alphabetically. The
 declaration index is what you want:
+
