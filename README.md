@@ -86,3 +86,4 @@ backfilling is a loop over dates rather than a separate code path.
 
 `MAX()` on an ENUM column compares the **strings**, not the declaration order.
 Rolling up an account that went `trusted → cautious → restricted` with
+`MAX(trust_level)` returns `trusted`, because it sorts last alphabetically. The
