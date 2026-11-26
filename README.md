@@ -90,3 +90,5 @@ Rolling up an account that went `trusted → cautious → restricted` with
 declaration index is what you want:
 
 ```sql
+ELT(MAX(trust_level + 0), 'trusted', 'cautious', 'restricted', 'cooldown')
+```
