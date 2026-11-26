@@ -93,3 +93,4 @@ declaration index is what you want:
 ELT(MAX(trust_level + 0), 'trusted', 'cautious', 'restricted', 'cooldown')
 ```
 
+A test caught this, which is the only reason it is not still in the schema.
