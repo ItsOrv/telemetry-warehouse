@@ -98,3 +98,4 @@ A test caught this, which is the only reason it is not still in the schema.
 ## Layout
 
 ```
+schema/01_naive.sql   the starting point
