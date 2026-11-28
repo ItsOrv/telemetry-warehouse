@@ -103,3 +103,4 @@ schema/02_tuned.sql   clustered key, covering index, ENUM
 schema/03_rollup.sql  daily summary table and its refresh procedure
 bench/run.py          load both, time the four queries
 tests/test_schema.py  correctness, not timing
+```
