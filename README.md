@@ -100,3 +100,4 @@ A test caught this, which is the only reason it is not still in the schema.
 ```
 schema/01_naive.sql   the starting point
 schema/02_tuned.sql   clustered key, covering index, ENUM
+schema/03_rollup.sql  daily summary table and its refresh procedure
