@@ -105,3 +105,4 @@ bench/run.py          load both, time the four queries
 tests/test_schema.py  correctness, not timing
 ```
 
+## Running it
