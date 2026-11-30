@@ -110,3 +110,4 @@ tests/test_schema.py  correctness, not timing
 ```bash
 docker run -d --name mysql-lab \
   -e MYSQL_ROOT_PASSWORD=labpass -e MYSQL_DATABASE=telemetry \
+  -p 127.0.0.1:33061:3306 mysql:8.0
