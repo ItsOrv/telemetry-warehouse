@@ -109,3 +109,4 @@ tests/test_schema.py  correctness, not timing
 
 ```bash
 docker run -d --name mysql-lab \
+  -e MYSQL_ROOT_PASSWORD=labpass -e MYSQL_DATABASE=telemetry \
