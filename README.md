@@ -108,3 +108,4 @@ tests/test_schema.py  correctness, not timing
 ## Running it
 
 ```bash
+docker run -d --name mysql-lab \
