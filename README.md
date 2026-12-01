@@ -112,3 +112,5 @@ docker run -d --name mysql-lab \
   -e MYSQL_ROOT_PASSWORD=labpass -e MYSQL_DATABASE=telemetry \
   -p 127.0.0.1:33061:3306 mysql:8.0
 
+python bench/run.py --accounts 200 --days 40
+pytest
