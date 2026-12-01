@@ -116,3 +116,4 @@ python bench/run.py --accounts 200 --days 40
 pytest
 ```
 
+Tests check that the rollup agrees with the base table, that re-running it
