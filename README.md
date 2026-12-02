@@ -117,3 +117,5 @@ pytest
 ```
 
 Tests check that the rollup agrees with the base table, that re-running it
+changes nothing, that the queries reach the indexes they were designed for, and
+that a duplicate sample for one account at one instant is rejected.
