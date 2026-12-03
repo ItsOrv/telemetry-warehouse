@@ -122,3 +122,4 @@ that a duplicate sample for one account at one instant is rejected.
 
 ## Licence
 
+MIT.
